@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://afeezlaguda.netlify.app/sitemap.xml

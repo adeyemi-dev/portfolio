@@ -74,7 +74,7 @@ P.append(dict(
     slug="databricks-lakehouse", cat="de", featured=True,
     title="Databricks Lakehouse Architecture",
     short="Designed and built a governed Bronze/Silver/Gold lakehouse that unified five fragmented systems into one trusted source of truth.",
-    role="Data Architect / Senior Data Engineer", client=CLIENT,
+    role="Designer & Lead Engineer", client=CLIENT,
     tech=["Databricks on Azure", "Delta Lake", "PySpark", "Spark SQL", "Unity Catalog", "Medallion Architecture", "SCD Type 2", "Kimball modelling"],
     viz=dict(big="500K+", label="records unified from 5 source systems", logos=["databricks", "spark", "azure", "pbi"]),
     problem="The business ran on five disconnected systems (Salesforce, HubSpot, NetSuite, YayPay and Pendo), and most reporting lived in spreadsheets. There was no single, governed foundation for BI, reverse-ETL or management reporting, so different teams brought different numbers to the same meeting.",
@@ -222,7 +222,7 @@ P.append(dict(
     slug="paginated-reports-salesforce", cat="bi",
     title="Power BI Paginated Reports in Salesforce",
     short="Embedded detailed Power BI reporting inside Salesforce for 50+ users, so nobody has to leave the CRM.",
-    role="BI Developer", client=CLIENT,
+    role="Senior BI Developer", client=CLIENT,
     tech=["Power BI Paginated Reports", "Salesforce (Apex, Visualforce)", "Embedded analytics"],
     viz=dict(big="~30%", label="faster reporting turnaround for 50+ CRM users", logos=["pbi", "salesforce"]),
     problem="Sales and Customer Success users wanted detailed operational reporting without leaving Salesforce, the tool they live in all day.",
@@ -358,18 +358,27 @@ STATS = [  # (number, suffix, label, animate)
 ]
 
 EXPERIENCE = [
-    dict(when="Jan 2023 – Present", now=True, title="Senior BI Developer", org="Datagene · London, UK",
-         sub="Also working as Data Architect / Data Engineer on a long-running client engagement",
-         points=["Designed and built a Databricks lakehouse (Bronze/Silver/Gold) that unifies five source systems and 500K+ records.",
-                 "Own 30+ production Power BI dashboards across four business functions, with a 40% uplift in active adoption.",
+    dict(when="Jan 2024 – Present", now=True, title="Senior BI Developer / Data Engineer", org="Datagene · London, UK",
+         points=["Own end-to-end data engineering and BI delivery across multiple engagements, from requirements and lakehouse design to pipelines, dashboards and user adoption.",
+                 "Designed and built a Databricks lakehouse (Bronze/Silver/Gold) that unifies five source systems and 500K+ records.",
+                 "Led the SQL Server → Databricks migration, reconciling every table source-to-target, with zero reporting-layer incidents after go-live.",
                  "Built reverse-ETL into Salesforce that cut API calls per run from ~14,000 to ~70 across 13,983 contracts.",
-                 "Led the SQL Server → Databricks migration with zero reporting-layer incidents after go-live.",
-                 "Started and shipped a reporting automation platform that cut manual reporting effort by 60%."]),
+                 "As sole engineer, automated 1,000+ Sales Orders from Salesforce through NetSuite to YayPay, with no production failures since release.",
+                 "Own 30+ production Power BI dashboards with a 40% uplift in active adoption, plus paginated reports embedded in Salesforce for 50+ users.",
+                 "Started and shipped a reporting automation platform that cut manual reporting effort by 60%.",
+                 "Lead data quality and GDPR-compliant governance, mentor junior analysts and plan sprints in JIRA."]),
+    dict(when="Jan 2023 – Dec 2023", title="BI Developer", org="Datagene · London, UK",
+         points=["Designed and built the first version of the data and reporting platform that the senior role now extends.",
+                 "Built the leading-indicator revenue report Sales leadership runs the quarter from.",
+                 "Delivered core Power BI dashboards across Commercial, Finance and Operations, with the SQL, star schemas and DAX behind them.",
+                 "Helped define reporting standards and quality checks, and trained colleagues on Power BI."]),
     dict(when="Jan 2021 – Dec 2022", title="Data Analyst", org="Eterrans",
-         points=["Built sales performance and customer engagement dashboards in Power BI and Tableau for senior staff.",
+         points=["Built sales performance and customer engagement dashboards in Power BI and Tableau that helped senior staff spot trends.",
                  "Cleaned and reconciled 500,000+ records from multiple source systems.",
-                 "Worked with cross-functional teams to agree shared metrics and consistent reporting."]),
-    dict(when="2017 – 2021", title="BSc Computer Science", org="University of Lagos",
+                 "Worked with cross-functional teams to agree shared metrics and consistent reporting definitions."]),
+    dict(when="Jul 2021 – Dec 2021", title="Software Engineer Intern", org="All-Tech Systems & Co · Lagos",
+         points=["Production web development with React, JavaScript, HTML and CSS; consumed and built REST APIs and contributed to a Python backend."]),
+    dict(when="Sept 2017 – 2021", title="BSc Computer Science", org="University of Lagos",
          points=["Modules included Database Systems, Data Structures and Algorithms, Data Analysis, Artificial Intelligence and Statistical Methods."]),
 ]
 
@@ -731,7 +740,7 @@ def page_home():
 <section class="hero" id="top"><div class="in">
   <div class="hero-grid">
     <div class="hero-copy">
-      <div class="hello"><span class="av">AL</span>Hi, I'm Afeez Laguda: Data Engineer &amp; Senior BI Developer</div>
+      <div class="hello"><span class="av">AL</span>Hi, I'm Afeez Laguda: Data Analyst · Data Engineer · Senior BI Developer</div>
       <h1 aria-label="Data your leaders can actually trust.">
         <span class="l"><span>Data your leaders</span></span>
         <span class="l"><span>can actually</span></span>
@@ -880,10 +889,10 @@ def page_about():
 </div></section>
 <section class="sec" style="padding-top:0"><div class="in about-grid">
   <aside class="idcard">
-    <div class="mono">AL</div><h2>Afeez Laguda</h2><p class="role">Data Engineer &amp; Senior BI Developer</p>
+    <div class="mono">AL</div><h2>Afeez Laguda</h2><p class="role">Data Analyst · Data Engineer · Senior BI Developer</p>
     <dl>
       <div><dt>Based in</dt><dd>London, UK</dd></div>
-      <div><dt>Currently</dt><dd>Senior BI Developer at Datagene, also working as Data Architect / Data Engineer on a long-running client engagement</dd></div>
+      <div><dt>Currently</dt><dd>Senior BI Developer / Data Engineer at Datagene (since Jan 2024; BI Developer there from Jan 2023)</dd></div>
       <div><dt>Experience</dt><dd>4+ years in production Data Engineering &amp; BI</dd></div>
       <div><dt>Certified</dt><dd>Databricks Data Engineer Professional · Microsoft PL-300</dd></div>
       <div><dt>Open to</dt><dd>Data Engineering, Analytics Engineering &amp; BI roles</dd></div>
@@ -893,7 +902,7 @@ def page_about():
   <div class="prose">
     <p><strong>I'm a Data Analyst and Data Engineer who turns complex business data into trusted, actionable insight</strong>, from lakehouse architecture on Databricks to the Power BI dashboards business leaders use every day.</p>
     <p>I studied Computer Science at the University of Lagos, where Database Systems, Statistical Methods and Data Analysis hooked me. My first data role, as a Data Analyst at Eterrans, taught me the lesson I still build around: <strong>a dashboard is only as good as the trust people place in it.</strong> I spent much of that role cleaning and reconciling 500,000+ records and getting teams to agree on shared metrics before building anything on top.</p>
-    <p>At Datagene I work as a Senior BI Developer and as Data Architect / Data Engineer on a long-running client engagement. I designed and built a Databricks lakehouse, which unifies Salesforce, HubSpot, NetSuite, YayPay and Pendo. I led the SQL Server → Databricks migration with zero reporting incidents, and engineered a reverse-ETL into Salesforce that went from ~14,000 API calls per run to ~70. I also own 30+ production Power BI dashboards, where user-focused design lifted active adoption by 40%.</p>
+    <p>I joined Datagene as a BI Developer in 2023, building the first version of the data and reporting platform, and moved up to Senior BI Developer / Data Engineer in 2024. I designed and built a Databricks lakehouse, which unifies Salesforce, HubSpot, NetSuite, YayPay and Pendo. I led the SQL Server → Databricks migration with zero reporting incidents, and engineered a reverse-ETL into Salesforce that went from ~14,000 API calls per run to ~70. I also own 30+ production Power BI dashboards, where user-focused design lifted active adoption by 40%.</p>
     <p>Some of my favourite work is the work nobody asked for. I noticed analysts losing their mornings to copy-paste, so I built an automation platform with Power Automate, Python and SQL that cut manual reporting effort across the business by 60%.</p>
     <h3>How I work</h3>
     <ul class="why stagger" style="grid-template-columns:1fr">
